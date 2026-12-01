@@ -98,3 +98,6 @@ Recommended setup:
 A single platform such as Render or Railway can also host both the frontend and API in one project.
 
 **Important for demos:** Phone microphones and cameras usually require HTTPS. The same-Wi-Fi `http://` address is fine for browsing, but a public HTTPS link is needed for reliable voice and camera use.
+## Off Campus Builder Challenge
+Built as part of Off Campus Hyderabad by GrowthX & AWS Developers.  
+**Off Campus Code:** `6P6DZ2`
